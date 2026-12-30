@@ -6,8 +6,6 @@ A cosy game about gathering, fishing and your own boat, on a small group of isla
 
 You need a Mac with an Apple chip (M1 or later) and macOS 14 or later. The download is about 600 MB.
 
-**Starting in 0.4:** choose **New game**, not **Start at dusk**, which skips the opening.
-
 ## Installing
 
 1. Open the downloaded file and drag Tidewick onto the Applications folder beside it.
